@@ -1,0 +1,29 @@
+# Healthcare Records Management (MS Access)
+
+A comprehensive healthcare database project built using Microsoft Access, designed to simulate the digital transformation of Indian government hospitals.
+
+## 📁 Project Files
+- `hospital_project.accdb`: Main Access database
+- `Patients.xlsx`, `Doctors.xlsx`, `Appointments.xlsx`, `Bills.xlsx`,`Prescription.xlsx`: Source data
+- `demo_video.mp4`: Optional recorded walkthrough
+- `report.pdf`: Project documentation
+
+## 🧩 Features
+- Patient and doctor records
+- Appointment scheduling
+- Bill generation with calculations
+- Relationships and lookup fields
+- Reports and queries for management
+- Designed user forms for simplified interaction
+
+## 📊 Tech Used
+- Microsoft Access 365
+- Excel (for bulk data imports)
+- SQL (within Access)
+- Windows 10 Game Bar (for demo recording)
+
+## 🙏 Acknowledgements
+Special thanks to:
+- Shaheer Shaik (Trainer)
+- Deepraj Vadhwane (Mentor)
+- Raghu Ram Aduri (Programming Manager, Innomatics)
